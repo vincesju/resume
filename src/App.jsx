@@ -6,8 +6,8 @@ function Sidebar() {
     <aside className="sidebar">
       <div className="profile-pic">
         <img src={profile} alt="Profile" className="profile-pic" />
+        <h1 className="sidebar-name">Justin Vince<br />Sunga</h1>
       </div>
-      <h1 className="sidebar-name">Justin Vince<br />Sunga</h1>
 
       <div className="sidebar-section">
         <h2>Contact</h2>
