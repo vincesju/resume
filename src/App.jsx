@@ -1,11 +1,11 @@
 import './App.css';
+import profile from './assets/images/profile.jpg';
 
-// ---------------- Components ----------------
 function Sidebar() {
   return (
     <aside className="sidebar">
       <div className="profile-pic">
-        <img src=".\src\assets\images\profile.jpg" alt="Profile" />
+        <img src={profile} alt="Profile" className="profile-pic" />
       </div>
       <h1 className="sidebar-name">Justin Vince<br />Sunga</h1>
 
