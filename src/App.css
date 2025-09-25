@@ -1,0 +1,209 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+@font-face {
+  font-family: 'Century Gothic Paneuropean Regular';
+  src: url('./assets/fonts/CenturyGothicPaneuropeanRegular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Century Gothic Paneuropean Bold';
+  src: url('./assets/fonts/CenturyGothicPaneuropeanBold.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Century Gothic Paneuropean Italic';
+  src: url('./assets/fonts/CenturyGothicPaneuropeanItalic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  font-family: 'Century Gothic Paneuropean Regular', sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.resume-container {
+  display: flex;
+  max-width: 1000px;
+  margin: 2rem auto;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Sidebar */
+.sidebar {
+  background: #094d73;
+  color: #fff;
+  width: 30%;
+  text-align: center;
+}
+
+.profile-pic img {
+  width: 230px;
+  height: 230px;
+  padding-top: 20px;
+}
+
+.sidebar-name {
+  font-family: 'Century Gothic Paneuropean Bold';
+  font-size: 2.4rem;
+  margin: 0.5rem 0 1rem;
+  text-align: left;
+  padding-left: 30px;
+}
+
+.sidebar-section {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.sidebar-section h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  background-color: #073e5c;
+  padding: 5px 0 5px 30px;
+  font-family: 'Century Gothic Paneuropean Bold';
+}
+
+.sidebar-section p {
+  font-size: 0.9rem;
+  margin: 0.3rem 0;
+  padding-left: 30px;
+}
+
+.sidebar-section strong {
+  font-family: 'Century Gothic Paneuropean Bold';
+}
+
+.sidebar-section ul {
+  padding-left: 1rem;
+  margin: 0;
+  padding-left: 45px;
+}
+
+.sidebar-section li {
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+/* Main Content */
+.main-content {
+  width: 70%;
+  padding: 1rem;
+}
+
+.main-section {
+  margin-bottom: 2rem;
+}
+
+.main-title {
+  font-family: 'Century Gothic Paneuropean Bold';
+  font-size: 1.3rem;
+  color: #0c3c60;
+  border-top: 2px solid #d5d6d6;
+  border-bottom: 2px solid #d5d6d6;
+  margin-bottom: 1rem;
+  padding: 0.3rem;
+}
+
+.edu-entry h3 {
+  font-family: 'Century Gothic Paneuropean Bold';
+  margin: 0;
+  font-size: 1.5rem;
+  padding-left: 120px;
+}
+
+.edu-entry p {
+  font-family: 'Century Gothic Paneuropean Italic';
+  font-size: 1  rem;
+  color: #555;
+  margin: 0 0 1rem;
+  padding-left: 120px;
+}
+
+/* Job Entries */
+.job-entry {
+  display: flex;
+  margin-bottom: 1.5rem;
+}
+
+.job-date {
+  width: 10%;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.job-details {
+  width: 90%;
+  padding-left: 60px;
+}
+
+.job-details h3 {
+  font-family: 'Century Gothic Paneuropean Bold';
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.company {
+  font-family: 'Century Gothic Paneuropean Italic';
+  font-style: italic;
+  font-size: 1rem;
+  margin: 0.2rem 0 0.5rem;
+  color: #666;
+}
+
+.job-details ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.job-details li {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+}
